@@ -1,0 +1,34 @@
+# Real-Time Face Swap - Dependencies
+# Python 3.10, 3.11, or 3.12 recommended
+
+# Core
+numpy>=1.26.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# ML/Inference
+onnx>=1.15.0
+onnxruntime-gpu>=1.16.0
+scikit-image>=0.21.0
+
+# Face Detection (MediaPipe - no compilation needed)
+mediapipe>=0.10.0
+
+# UI
+customtkinter>=5.2.0
+tkinterdnd2>=0.3.0
+
+# Virtual Camera (OBS integration)
+pyvirtualcam>=0.10.0
+
+# Utilities
+psutil>=5.9.0
+tqdm>=4.65.0
+requests>=2.31.0
+typing-extensions>=4.8.0
+
+# Training & Data Preparation
+torch>=2.0.0
+torchvision>=0.15.0
+scipy>=1.10.0
+scikit-learn>=1.3.0

@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Build outputs
+dist/
+build/
+*.exe
+*.spec.bak
+
+# AI Models (large files - users download separately)
+*.onnx
+*.tflite
+*.npy
+*.pkl
+*.pt
+*.pth
+models/detection/
+models/swapper/
+models/enhancement/
+models/recognition/
+models/gfpgan/
+models/parsing/
+models/voice/
+
+# Cache
+cache/
+*.cache
+.cache/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Test/Sample files
+*.mp4
+*.avi
+*.mov
+test_*.png
+test_*.jpg
+debug_*.png
+*_swapped.*
+output_*.*
+
+# Temp files
+*.tmp
+*.temp
+temp_*/
+.temp/
+
+# Installers
+*.msi
+OBS*.exe
