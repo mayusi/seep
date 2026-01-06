@@ -47,7 +47,7 @@
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/seep.git
+git clone https://github.com/mayusi/seep.git
 cd seep
 pip install -r requirements.txt
 ```
